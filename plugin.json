@@ -1,0 +1,10 @@
+{
+  "name": "cheeseonamonkey/synthetic",
+  "title": "Synthetic",
+  "description": "Synthetic OpenAI-compatible API and hosted model catalog",
+  "version": "0.1.0",
+  "a0lite": ">=0.19",
+  "dependencies": {
+    "cheeseonamonkey/llm_wiring": ">=0.1,<0.2"
+  }
+}
