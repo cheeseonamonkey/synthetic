@@ -58,7 +58,9 @@ class Synthetic(Provider):
     @catalog
     async def models(self, provider):
         self._provider = provider
-        return await self._refresh(provider)
+        catalog = await self._refresh(provider)
+        return {"availability": catalog.get("availability", "verified"),
+                "models": core.catalog_rows(catalog.get("models", []))}
 
     @preflight
     async def check(self, model, row):
