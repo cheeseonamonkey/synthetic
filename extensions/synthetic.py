@@ -1,19 +1,19 @@
-"""Synthetic for A0Lite: one annotated class on llm_wiring.
+"""Synthetic for A0Lite: one annotated class on a0_llm_wiring.
 
 The class below is the whole provider: its values are class attributes
 and its labelled methods are the catalog and the preflight. All
-machinery — HTTP sources, discovery, catalog policy — is llm_wiring's
+machinery — HTTP sources, discovery, catalog policy — is a0_llm_wiring's
 shared provider core; the lifecycle plumbing (preset merge, verified
-listing, fail-closed selection and save validation) is llm_wiring's
-providers module. If llm_wiring is disabled or absent, the import below
+listing, fail-closed selection and save validation) is a0_llm_wiring's
+providers module. If a0_llm_wiring is disabled or absent, the import below
 fails and this plugin does not load — fail-closed, by design.
 """
 import types
 
 from core import config
-from plugins.cheeseonamonkey.llm_wiring.extensions.decorators import (
+from plugins.cheeseonamonkey.a0_llm_wiring.extensions.decorators import (
     Provider, catalog, preflight)
-from plugins.cheeseonamonkey.llm_wiring.helpers import provider_core as core
+from plugins.cheeseonamonkey.a0_llm_wiring.helpers import provider_core as core
 
 TIMEOUT = 10.0
 

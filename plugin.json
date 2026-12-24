@@ -5,6 +5,6 @@
   "version": "0.1.0",
   "a0lite": ">=0.19",
   "dependencies": {
-    "cheeseonamonkey/llm_wiring": ">=0.1,<0.2"
+    "cheeseonamonkey/a0-llm-wiring": ">=0.1,<0.2"
   }
 }
